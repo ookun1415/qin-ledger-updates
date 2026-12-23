@@ -1,0 +1,5 @@
+{
+    "versionCode":  71,
+    "versionName":  "2.3.5",
+    "notes":  "「Google 雲端備份」新增是否連接 LifeHub 的開關（預設關閉）：\n• 不連接 LifeHub 時改用獨立的純手機 Google 雲端備份，涵蓋完整帳務、收據照片與個人設定，不再出現電腦同步衝突。\n• 支援新手機登入自動還原、異機覆蓋前確認，以及「從 Google 雲端還原」一鍵還原。\n• 需要與電腦版 LifeHub 雙向同步時，可在「更多 → Google 雲端備份」隨時打開「連接 LifeHub 同步」開關。"
+}
